@@ -1,5 +1,5 @@
 import { useSelector, useDispatch } from "react-redux";
-import { increment, decrement, reset, selectCount } from "../../store/counterSlice";
+import { increment, decrement, reset, selectCount } from "../../store/Slice/counterSlice";
 import Button from "../../components/Button";
 
 const Services = () => {

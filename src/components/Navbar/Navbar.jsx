@@ -14,7 +14,7 @@ const Navbar = () => {
         <NavItem to="/" text="Home" />
         <NavItem to="/products" text="Products" />
         <NavItem to="/services" text="Services" />
-        <NavItem to="/contact" text="Contact" />
+        <NavItem to="/user" text="User" />
       </ul>
 
       <div className="hamburger-wrapper">
@@ -26,7 +26,7 @@ const Navbar = () => {
           <NavItem to="/" text="Home" />
           <NavItem to="/products" text="Products" />
           <NavItem to="/services" text="Services" />
-          <NavItem to="/contact" text="Contact" />
+          <NavItem to="/user" text="User" />
         </ul>
       )}
     </nav>
