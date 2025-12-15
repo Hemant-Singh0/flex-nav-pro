@@ -1,8 +1,12 @@
-@import "variables";
-@import "mixins";
-@import "global";
-@import "components/productCard";
-@import "components/homeCard";
-@import "components/button";
-@import "components/services";
-@import "components/users";
+@use "variables";
+@use "mixins";
+@use "global";
+@use "components/productCard";
+@use "components/homeCard";
+@use "components/button";
+@use "components/services";
+@use "components/users";
+@use "components/navbar";
+@use "components/navItem";
+@use "./components/login";
+

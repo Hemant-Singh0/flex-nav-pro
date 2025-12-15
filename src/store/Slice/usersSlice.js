@@ -1,6 +1,5 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 
-// Async thunk
 export const fetchUsers = createAsyncThunk(
   "users/fetchUsers",
   async () => {
